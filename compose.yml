@@ -1,0 +1,10 @@
+services:
+ node-docker-app:
+   container_name: hello_devOps
+   build: .
+   ports: 
+    - "2000:2000"
+   volumes: 
+    - ./:/app
+    - /app/node_modules
+    
